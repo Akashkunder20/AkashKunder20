@@ -29,7 +29,7 @@
 
 **Data & ML:** NumPy, Pandas, Matplotlib, SciPy, scikit-learn, TensorFlow
 
-**Tools:** Figma, Canva, Vercel
+**Tools:** Git, GitHub, VS Code, Postman, MongoDB Compass, npm, Vercel, Figma, Canva
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
