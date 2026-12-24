@@ -3,11 +3,16 @@
 
 **🌐 Connect With Me**
 
-💼 Portfolio: Visit My Portfolio
-💻 GitHub: AkashKunder20
+💼 Portfolio: [Visit My Portfolio](https://akashkunder.vercel.app/)
+
+💻 GitHub: [AkashKunder20](https://github.com/AkashKunder20)
+
 🔗 LinkedIn: Connect with me
+
 📧 Email: Contact Me
+
 📸 Instagram: Follow Me
+
 
 
 ## 🌐 Socials:
