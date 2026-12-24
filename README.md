@@ -1,8 +1,13 @@
 # 💫 About Me:
 ⭐Akash Kunder — a Full-Stack Developer skilled in MERN Stack Interested in developing interactive and responsive web apps.
 
-# 🔑 Portfolio
-Check out my portfolio : https://akashkunder.vercel.app/
+**🌐 Connect With Me**
+
+💼 Portfolio: Visit My Portfolio
+💻 GitHub: AkashKunder20
+🔗 LinkedIn: Connect with me
+📧 Email: Contact Me
+📸 Instagram: Follow Me
 
 
 ## 🌐 Socials:
