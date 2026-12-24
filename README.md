@@ -14,6 +14,12 @@
 
 📸 Instagram: [Follow Me](https://instagram.com/_.aksh_kunder._)
 
+### 💼 Professional Experience
+
+Contributed to 3 company projects involving UI/UX design and full-stack development, gaining hands-on experience in building responsive interfaces and developing application features.
+
+*Project details and source code are confidential.*
+
 
 ## 🧰 Tech Stack
 
