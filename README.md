@@ -18,11 +18,17 @@
 ## 🧰 Tech Stack
 
 **Languages:** C, C++, Java, JavaScript, Python
+
 **Frontend:** HTML5, React, Vite, Tailwind CSS, Bootstrap, Three.js, Chart.js
+
 **Backend:** Node.js, Express, Flask, JWT
+
 **Mobile:** React Native, Flutter
+
 **Databases:** MongoDB, MySQL
+
 **Data & ML:** NumPy, Pandas, Matplotlib, SciPy, scikit-learn, TensorFlow
+
 **Tools:** Figma, Canva, Vercel
 
 ### ✍️ Random Dev Quote
